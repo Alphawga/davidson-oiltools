@@ -1,0 +1,169 @@
+/* ============================================
+   ABOUT PAGE STYLES
+   ============================================ */
+
+.about__intro {
+    max-width: 900px;
+}
+
+.about__intro-text {
+    margin-bottom: var(--space-lg);
+}
+
+.about__intro-text:last-child {
+    margin-bottom: 0;
+}
+
+/* Mission Vision Values Grid */
+.mvv-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+    margin-bottom: var(--space-2xl);
+}
+
+.mvv-card {
+    padding: var(--space-xl);
+    background: var(--color-bg-white);
+    position: relative;
+}
+
+.mvv-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 60px;
+    background: var(--color-primary);
+}
+
+.mvv-card__title {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-md);
+}
+
+.mvv-card__text {
+    font-size: 1rem;
+    color: var(--color-text-secondary);
+    line-height: 1.7;
+}
+
+/* Values Section */
+.values-section__title {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-lg);
+    text-align: center;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-md);
+}
+
+.value-card {
+    padding: var(--space-lg);
+    background: var(--color-bg-white);
+    text-align: center;
+}
+
+.value-card__title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: var(--space-xs);
+}
+
+.value-card__description {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+    line-height: 1.5;
+}
+
+/* Capabilities Grid */
+.capabilities-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-lg);
+}
+
+.capability-card {
+    text-align: center;
+    padding: var(--space-xl);
+    border: 1px solid var(--color-border);
+    position: relative;
+}
+
+.capability-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 4px;
+    background: var(--color-primary);
+}
+
+.capability-card__value {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 300;
+    color: var(--color-primary);
+    margin-bottom: var(--space-xs);
+}
+
+.capability-card__label {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-sm);
+}
+
+.capability-card__description {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+    line-height: 1.5;
+}
+
+/* About CTA */
+.about-cta {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.about-cta__title {
+    font-size: 2rem;
+    font-weight: 300;
+    color: var(--color-text-inverse);
+    margin-bottom: var(--space-lg);
+}
+
+.about-cta__buttons {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-md);
+    flex-wrap: wrap;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .capabilities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .mvv-grid,
+    .values-grid,
+    .capabilities-grid {
+        grid-template-columns: 1fr;
+    }
+}

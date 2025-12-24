@@ -1,0 +1,135 @@
+.qhse-intro {
+    max-width: 900px;
+}
+
+.qhse-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-lg);
+}
+
+.qhse-card {
+    padding: var(--space-xl);
+    background: var(--color-bg-white);
+    position: relative;
+}
+
+.qhse-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 60px;
+    background: var(--color-primary);
+}
+
+.qhse-card__title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-sm);
+}
+
+.qhse-card__description {
+    font-size: 0.9375rem;
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+}
+
+.certs-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-lg);
+}
+
+.cert-card {
+    text-align: center;
+    padding: var(--space-xl);
+    border: 2px solid var(--color-primary);
+}
+
+.cert-card__title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: var(--space-xs);
+}
+
+.cert-card__description {
+    font-size: 0.875rem;
+    color: var(--color-text-secondary);
+}
+
+.emergency-section {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.emergency-section__title {
+    font-size: 2rem;
+    font-weight: 300;
+    color: var(--color-text-inverse);
+    margin-bottom: var(--space-md);
+}
+
+.emergency-section__text {
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: var(--space-xl);
+    line-height: 1.7;
+}
+
+.emergency-section__contact {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.emergency-section__label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.emergency-section__phone {
+    font-size: 2rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.qhse-cta {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.qhse-cta__title {
+    font-size: 2rem;
+    font-weight: 300;
+    color: var(--color-text-primary);
+    margin-bottom: var(--space-md);
+}
+
+.qhse-cta__text {
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-lg);
+    line-height: 1.7;
+}
+
+.qhse-cta__buttons {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-md);
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+
+    .qhse-grid,
+    .certs-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,96 @@
+/* ============================================
+   SERVICE CARD COMPONENT STYLES
+   ============================================ */
+
+.service-card {
+    background: var(--color-bg-light);
+    overflow: hidden;
+    transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+}
+
+.service-card__image-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card__image {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    transition: transform var(--transition-normal);
+}
+
+.service-card:hover .service-card__image {
+    transform: scale(1.05);
+}
+
+.service-card__content {
+    position: relative;
+    padding: var(--space-lg);
+}
+
+/* Red bracket accent */
+.service-card__content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40px;
+    height: 4px;
+    background: var(--color-primary);
+}
+
+.service-card__content::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 40px;
+    background: var(--color-primary);
+}
+
+.service-card__title {
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin-bottom: var(--space-sm);
+    color: var(--color-text-primary);
+}
+
+.service-card__description {
+    font-size: 0.9375rem;
+    color: var(--color-text-secondary);
+    margin-bottom: var(--space-md);
+    line-height: 1.6;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.service-card__link {
+    color: var(--color-primary);
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.service-card__link::after {
+    content: '›';
+    font-size: 1.2em;
+    transition: transform var(--transition-fast);
+}
+
+.service-card:hover .service-card__link::after {
+    transform: translateX(4px);
+}
